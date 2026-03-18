@@ -1,0 +1,10 @@
+{
+  "id": "trae",
+  "name": "Trae",
+  "installPath": ".trae/rules/",
+  "skillFilename": "cybrdesign.md",
+  "supportsQuickRef": true,
+  "config": {
+    "version": "1.0.0"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "codex",
+  "name": "OpenAI Codex",
+  "installPath": ".codex/skills/",
+  "skillFilename": "SKILL.md",
+  "supportsQuickRef": true,
+  "config": {
+    "version": "1.0.0"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "cursor",
+  "name": "Cursor",
+  "installPath": ".cursor/rules/",
+  "skillFilename": "cybrdesign.mdc",
+  "supportsQuickRef": true,
+  "config": {
+    "version": "1.0.0",
+    "globs": ["**/*.{css,scss,tsx,jsx,vue,svelte}"],
+    "alwaysApply": false
+  }
+}

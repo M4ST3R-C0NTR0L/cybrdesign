@@ -1,0 +1,18 @@
+{
+  "id": "claude",
+  "name": "Claude Code",
+  "installPath": ".claude/skills/cybrdesign/",
+  "skillFilename": "SKILL.md",
+  "supportsQuickRef": true,
+  "config": {
+    "version": "1.0.0",
+    "autoLoad": true,
+    "commands": [
+      "init",
+      "scan",
+      "export",
+      "preview",
+      "update"
+    ]
+  }
+}

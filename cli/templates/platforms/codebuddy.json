@@ -1,0 +1,10 @@
+{
+  "id": "codebuddy",
+  "name": "CodeBuddy",
+  "installPath": ".codebuddy/skills/",
+  "skillFilename": "SKILL.md",
+  "supportsQuickRef": true,
+  "config": {
+    "version": "1.0.0"
+  }
+}

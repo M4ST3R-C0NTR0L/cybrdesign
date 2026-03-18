@@ -1,0 +1,10 @@
+{
+  "id": "roocode",
+  "name": "Roo Code",
+  "installPath": ".roo/rules/",
+  "skillFilename": "cybrdesign.md",
+  "supportsQuickRef": true,
+  "config": {
+    "version": "1.0.0"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "gemini",
+  "name": "Gemini CLI",
+  "installPath": ".gemini/skills/",
+  "skillFilename": "SKILL.md",
+  "supportsQuickRef": true,
+  "config": {
+    "version": "1.0.0"
+  }
+}

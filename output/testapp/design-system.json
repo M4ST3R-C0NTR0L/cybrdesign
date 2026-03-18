@@ -1,0 +1,298 @@
+{
+  "projectName": "TestApp",
+  "query": "saas dashboard",
+  "style": "SaaS Mobile (High-Tech Boutique)",
+  "generatedAt": "2026-03-18T19:22:49.416243",
+  "colors": {
+    "Primary": "#2563EB",
+    "OnPrimary": "#FFFFFF",
+    "Secondary": "#3B82F6",
+    "OnSecondary": "#FFFFFF",
+    "Accent": "#EA580C",
+    "OnAccent": "#FFFFFF",
+    "Background": "#F8FAFC",
+    "Foreground": "#1E293B",
+    "Card": "#FFFFFF",
+    "CardForeground": "#1E293B",
+    "Muted": "#E9EFF8",
+    "MutedForeground": "#64748B",
+    "Border": "#E2E8F0",
+    "Destructive": "#DC2626",
+    "OnDestructive": "#FFFFFF",
+    "Ring": "#2563EB"
+  },
+  "darkColors": {
+    "Primary": "#1b5ff4",
+    "OnPrimary": "#999999",
+    "Secondary": "#317fff",
+    "OnSecondary": "#999999",
+    "Accent": "#f55400",
+    "OnAccent": "#999999",
+    "Background": "#1c2732",
+    "Foreground": "#d5dce8",
+    "Card": "#4c4c4c",
+    "CardForeground": "#d5dce8",
+    "Muted": "#1f3f71",
+    "MutedForeground": "#d2d7de",
+    "Border": "#2d425e",
+    "Destructive": "#f4bdbd",
+    "OnDestructive": "#4c4c4c",
+    "Ring": "#b8ccf8"
+  },
+  "typography": {
+    "headingFont": "Plus Jakarta Sans",
+    "bodyFont": "Plus Jakarta Sans",
+    "category": "Sans + Sans",
+    "mood": "friendly, modern, saas, clean, approachable, professional",
+    "googleFontsURL": "https://fonts.google.com/share?selection.family=Plus+Jakarta+Sans:wght@300;400;500;600;700",
+    "cssImport": "@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');",
+    "tailwindConfig": "fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'] }"
+  },
+  "accessibility": {
+    "summary": {
+      "pass": 6,
+      "fail": 2,
+      "warnings": 1
+    },
+    "checks": [
+      {
+        "background": {
+          "key": "Background",
+          "color": "#F8FAFC"
+        },
+        "text": {
+          "key": "Foreground",
+          "color": "#1E293B"
+        },
+        "ratio": 13.98,
+        "level": "AAA",
+        "passes_aa": true,
+        "passes_aa_large": true,
+        "passes_aaa": true,
+        "severity": "pass"
+      },
+      {
+        "background": {
+          "key": "Background",
+          "color": "#F8FAFC"
+        },
+        "text": {
+          "key": "CardForeground",
+          "color": "#1E293B"
+        },
+        "ratio": 13.98,
+        "level": "AAA",
+        "passes_aa": true,
+        "passes_aa_large": true,
+        "passes_aaa": true,
+        "severity": "pass"
+      },
+      {
+        "background": {
+          "key": "Background",
+          "color": "#F8FAFC"
+        },
+        "text": {
+          "key": "MutedForeground",
+          "color": "#64748B"
+        },
+        "ratio": 4.55,
+        "level": "AA",
+        "passes_aa": true,
+        "passes_aa_large": true,
+        "passes_aaa": false,
+        "severity": "pass"
+      },
+      {
+        "background": {
+          "key": "Card",
+          "color": "#FFFFFF"
+        },
+        "text": {
+          "key": "Foreground",
+          "color": "#1E293B"
+        },
+        "ratio": 14.63,
+        "level": "AAA",
+        "passes_aa": true,
+        "passes_aa_large": true,
+        "passes_aaa": true,
+        "severity": "pass"
+      },
+      {
+        "background": {
+          "key": "Card",
+          "color": "#FFFFFF"
+        },
+        "text": {
+          "key": "CardForeground",
+          "color": "#1E293B"
+        },
+        "ratio": 14.63,
+        "level": "AAA",
+        "passes_aa": true,
+        "passes_aa_large": true,
+        "passes_aaa": true,
+        "severity": "pass"
+      },
+      {
+        "background": {
+          "key": "Card",
+          "color": "#FFFFFF"
+        },
+        "text": {
+          "key": "MutedForeground",
+          "color": "#64748B"
+        },
+        "ratio": 4.76,
+        "level": "AA",
+        "passes_aa": true,
+        "passes_aa_large": true,
+        "passes_aaa": false,
+        "severity": "pass"
+      },
+      {
+        "background": {
+          "key": "CardForeground",
+          "color": "#1E293B"
+        },
+        "text": {
+          "key": "Foreground",
+          "color": "#1E293B"
+        },
+        "ratio": 1.0,
+        "level": "Fail",
+        "passes_aa": false,
+        "passes_aa_large": false,
+        "passes_aaa": false,
+        "severity": "error"
+      },
+      {
+        "background": {
+          "key": "CardForeground",
+          "color": "#1E293B"
+        },
+        "text": {
+          "key": "CardForeground",
+          "color": "#1E293B"
+        },
+        "ratio": 1.0,
+        "level": "Fail",
+        "passes_aa": false,
+        "passes_aa_large": false,
+        "passes_aaa": false,
+        "severity": "error"
+      },
+      {
+        "background": {
+          "key": "CardForeground",
+          "color": "#1E293B"
+        },
+        "text": {
+          "key": "MutedForeground",
+          "color": "#64748B"
+        },
+        "ratio": 3.07,
+        "level": "AA Large",
+        "passes_aa": false,
+        "passes_aa_large": true,
+        "passes_aaa": false,
+        "severity": "warning"
+      }
+    ],
+    "recommendations": [
+      {
+        "issue": "Low contrast between CardForeground and Foreground",
+        "current_ratio": 1.0,
+        "suggestion": "Adjust CardForeground to #080b10",
+        "action": "adjust_background",
+        "original": "#1E293B",
+        "suggested": "#080b10"
+      },
+      {
+        "issue": "Low contrast between CardForeground and CardForeground",
+        "current_ratio": 1.0,
+        "suggestion": "Adjust CardForeground to #080b10",
+        "action": "adjust_background",
+        "original": "#1E293B",
+        "suggested": "#080b10"
+      }
+    ]
+  },
+  "accessibilityScore": 66,
+  "recommendations": {
+    "component_libraries": [
+      {
+        "name": "shadcn/ui",
+        "score": 13,
+        "description": "Beautifully designed components built on Radix UI primitives",
+        "best_for": [
+          "modern",
+          "clean",
+          "minimal",
+          "professional"
+        ],
+        "style_keywords": [
+          "minimal",
+          "swiss",
+          "corporate",
+          "saas"
+        ],
+        "install": "npx shadcn@latest init",
+        "components": "npx shadcn add button card dialog",
+        "rating": 10
+      }
+    ],
+    "icon_libraries": [
+      {
+        "name": "Lucide",
+        "score": 13,
+        "description": "Beautiful, consistent icons. Best overall choice",
+        "install": "npm install lucide-react",
+        "import": "import {{ Icons }} from 'lucide-react'",
+        "best_for": [
+          "modern",
+          "minimal",
+          "professional",
+          "saas"
+        ],
+        "rating": 10
+      }
+    ],
+    "animation_libraries": [
+      {
+        "name": "Framer Motion",
+        "score": 3,
+        "description": "Production-ready motion library for React",
+        "install": "npm install framer-motion",
+        "import": "import {{ motion }} from 'framer-motion'",
+        "best_for": [
+          "react",
+          "declarative",
+          "modern",
+          "interactive"
+        ],
+        "complexity": "Medium",
+        "rating": 10
+      }
+    ]
+  },
+  "cssVariables": ":root {\n  --color-primary: #2563EB;\n  --color-on-primary: #FFFFFF;\n  --color-secondary: #3B82F6;\n  --color-on-secondary: #FFFFFF;\n  --color-accent: #EA580C;\n  --color-on-accent: #FFFFFF;\n  --color-background: #F8FAFC;\n  --color-foreground: #1E293B;\n  --color-card: #FFFFFF;\n  --color-card-foreground: #1E293B;\n  --color-muted: #E9EFF8;\n  --color-muted-foreground: #64748B;\n  --color-border: #E2E8F0;\n  --color-destructive: #DC2626;\n  --color-on-destructive: #FFFFFF;\n  --color-ring: #2563EB;\n\n  /* Spacing Scale */\n  --spacing-xs: 0.125rem;\n  --spacing-sm: 0.25rem;\n  --spacing-md: 0.5rem;\n  --spacing-lg: 1rem;\n  --spacing-xl: 1.5rem;\n  --spacing-2xl: 2rem;\n  --spacing-3xl: 3rem;\n  --spacing-4xl: 4rem;\n\n  /* Typography */\n  --font-heading: 'Plus Jakarta Sans', system-ui, sans-serif;\n  --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;\n\n  /* Font Sizes */\n  --text-xs: 0.75rem;\n  --text-sm: 0.875rem;\n  --text-base: 1rem;\n  --text-lg: 1.125rem;\n  --text-xl: 1.25rem;\n  --text-2xl: 1.5rem;\n  --text-3xl: 1.875rem;\n  --text-4xl: 2.25rem;\n  --text-5xl: 3rem;\n\n  /* Shadows */\n  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);\n  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);\n  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);\n  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);\n\n  /* Border Radius */\n  --radius-none: 0;\n  --radius-sm: 0.125rem;\n  --radius-md: 0.375rem;\n  --radius-lg: 0.5rem;\n  --radius-xl: 0.75rem;\n  --radius-full: 9999px;\n}\n\n@media (prefers-color-scheme: dark) {\n  :root {\n    --color-primary: #1b5ff4;\n    --color-on-primary: #999999;\n    --color-secondary: #317fff;\n    --color-on-secondary: #999999;\n    --color-accent: #f55400;\n    --color-on-accent: #999999;\n    --color-background: #1c2732;\n    --color-foreground: #d5dce8;\n    --color-card: #4c4c4c;\n    --color-card-foreground: #d5dce8;\n    --color-muted: #1f3f71;\n    --color-muted-foreground: #d2d7de;\n    --color-border: #2d425e;\n    --color-destructive: #f4bdbd;\n    --color-on-destructive: #4c4c4c;\n    --color-ring: #b8ccf8;\n  }\n}\n\n.dark {\n  --color-primary: #1b5ff4;\n  --color-on-primary: #999999;\n  --color-secondary: #317fff;\n  --color-on-secondary: #999999;\n  --color-accent: #f55400;\n  --color-on-accent: #999999;\n  --color-background: #1c2732;\n  --color-foreground: #d5dce8;\n  --color-card: #4c4c4c;\n  --color-card-foreground: #d5dce8;\n  --color-muted: #1f3f71;\n  --color-muted-foreground: #d2d7de;\n  --color-border: #2d425e;\n  --color-destructive: #f4bdbd;\n  --color-on-destructive: #4c4c4c;\n  --color-ring: #b8ccf8;\n}",
+  "tailwindConfig": "import type { Config } from \"tailwindcss\";\n\nconst config: Config = {\n  darkMode: [\"class\"],\n  content: [\n    \"./src/pages/**/*/{js,ts,jsx,tsx,mdx}\",\n    \"./src/components/**/*/{js,ts,jsx,tsx,mdx}\",\n    \"./src/app/**/*/{js,ts,jsx,tsx,mdx}\",\n  ],\n  theme: {\n    extend: {\n      colors: {\n        background: \"#F8FAFC\",\n        foreground: \"#1E293B\",\n        card: \"#FFFFFF\",\n        card-foreground: \"#1E293B\",\n        primary: \"#2563EB\",\n        secondary: \"#3B82F6\",\n        muted: \"#E9EFF8\",\n        muted-foreground: \"#64748B\",\n        accent: \"#EA580C\",\n        destructive: \"#DC2626\",\n        border: \"#E2E8F0\",\n        ring: \"#2563EB\",\n      },\n      fontFamily: {\n        sans: [\"Plus Jakarta Sans\", \"system-ui\", \"sans-serif\"],\n      },\n      spacing: {\n        xs: \"0.125rem\",\n        sm: \"0.25rem\",\n        md: \"0.5rem\",\n        lg: \"1rem\",\n        xl: \"1.5rem\",\n        \"2xl\": \"2rem\",\n        \"3xl\": \"3rem\",\n        \"4xl\": \"4rem\",\n      },\n      borderRadius: {\n        none: \"0\",\n        sm: \"0.125rem\",\n        md: \"0.375rem\",\n        lg: \"0.5rem\",\n        xl: \"0.75rem\",\n        \"2xl\": \"1rem\",\n        full: \"9999px\",\n      },\n      boxShadow: {\n        sm: \"0 1px 2px 0 rgb(0 0 0 / 0.05)\",\n        DEFAULT: \"0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1)\",\n        md: \"0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1)\",\n        lg: \"0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)\",\n        xl: \"0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1)\",\n      },\n      keyframes: {\n        \"accordion-down\": {\n          from: { height: \"0\" },\n          to: { height: \"var(--radix-accordion-content-height)\" },\n        },\n        \"accordion-up\": {\n          from: { height: \"var(--radix-accordion-content-height)\" },\n          to: { height: \"0\" },\n        },\n      },\n      animation: {\n        \"accordion-down\": \"accordion-down 0.2s ease-out\",\n        \"accordion-up\": \"accordion-up 0.2s ease-out\",\n      },\n    },\n  },\n  plugins: [require(\"tailwindcss-animate\")],\n};\n\nexport default config;\n",
+  "responsiveBreakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "2xl": "1536px"
+  },
+  "searchResults": {
+    "count": 0,
+    "files": [
+      "colors.json",
+      "typography.json",
+      "styles.json",
+      "icons.json"
+    ]
+  }
+}

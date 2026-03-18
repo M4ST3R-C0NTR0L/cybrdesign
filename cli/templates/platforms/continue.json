@@ -1,0 +1,10 @@
+{
+  "id": "continue",
+  "name": "Continue",
+  "installPath": ".continue/skills/",
+  "skillFilename": "SKILL.md",
+  "supportsQuickRef": true,
+  "config": {
+    "version": "1.0.0"
+  }
+}

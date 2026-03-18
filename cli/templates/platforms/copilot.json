@@ -1,0 +1,10 @@
+{
+  "id": "copilot",
+  "name": "GitHub Copilot",
+  "installPath": ".github/copilot/",
+  "skillFilename": "cybrdesign.md",
+  "supportsQuickRef": false,
+  "config": {
+    "version": "1.0.0"
+  }
+}

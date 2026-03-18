@@ -1,0 +1,12 @@
+{
+  "id": "openclaw",
+  "name": "OpenClaw",
+  "installPath": ".openclaw/skills/cybrdesign/",
+  "skillFilename": "SKILL.md",
+  "supportsQuickRef": true,
+  "config": {
+    "version": "1.0.0",
+    "type": "skill",
+    "commands": ["init", "scan", "export", "preview", "update"]
+  }
+}

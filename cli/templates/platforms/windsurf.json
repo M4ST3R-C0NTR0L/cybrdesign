@@ -1,0 +1,11 @@
+{
+  "id": "windsurf",
+  "name": "Windsurf",
+  "installPath": ".windsurf/rules/",
+  "skillFilename": "cybrdesign.md",
+  "supportsQuickRef": true,
+  "config": {
+    "version": "1.0.0",
+    "type": "rule"
+  }
+}

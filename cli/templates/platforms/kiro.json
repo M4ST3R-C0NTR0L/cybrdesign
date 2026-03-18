@@ -1,0 +1,10 @@
+{
+  "id": "kiro",
+  "name": "Kiro",
+  "installPath": ".kiro/skills/",
+  "skillFilename": "SKILL.md",
+  "supportsQuickRef": true,
+  "config": {
+    "version": "1.0.0"
+  }
+}

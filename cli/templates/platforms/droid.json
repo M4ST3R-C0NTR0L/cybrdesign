@@ -1,0 +1,10 @@
+{
+  "id": "droid",
+  "name": "Droid",
+  "installPath": ".droid/skills/",
+  "skillFilename": "SKILL.md",
+  "supportsQuickRef": true,
+  "config": {
+    "version": "1.0.0"
+  }
+}
